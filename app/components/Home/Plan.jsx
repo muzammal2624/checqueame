@@ -13,7 +13,7 @@ const Plan = () => {
         </div>
         {/* plans */}
         <div className="flex flex-col md:flex-row justify-between  gap-12 ">
-          <div className="p-8 rounded-3xl w-[390px] h-[560px] hadow-[0_4px_20px_rgba(34,106,152,0.1)] border border-[#2CADE4]">
+          <div className="p-8 rounded-3xl w-[378] md:w-[390px] h-[560px] shadow-[0_4px_20px_rgba(34,106,152,0.1)] border border-[#2CADE4]">
             <h2 className="text-3xl font-bold mb-4">Basic</h2>
             <p className="text-xl  mb-2">
               A one-time credit score <br /> check.
@@ -47,7 +47,7 @@ const Plan = () => {
             </Link>
           </div>
           {/* card-2 */}
-          <div className="p-6 rounded-3xl w-[390px] h-[622px] mt-[-25px] shadow-[0_4px_20px_rgba(34,106,152,0.1)] border border-[#2CADE4] bg-[rgba(44,173,228,1)] text-white">
+          <div className="p-6 rounded-3xl w-[378] md:w-[390px] h-[622px] mt-[-25px] shadow-[0_4px_20px_rgba(34,106,152,0.1)] border border-[#2CADE4] bg-[rgba(44,173,228,1)] text-white">
             <h2 className="text-3xl font-bold mb-4">Standard</h2>
             <p className="text-xl  mb-12">
               Monthly credit updates and <br /> alert.
@@ -81,7 +81,7 @@ const Plan = () => {
             </Link>
           </div>
           {/* card-3 */}
-          <div className="p-6 rounded-3xl w-[390px] h-[560px] hadow-[0_4px_20px_rgba(34,106,152,0.1)] border border-[#2CADE4]">
+          <div className="p-6 rounded-3xl w-[378] md:w-[390px] h-[560px] hadow-[0_4px_20px_rgba(34,106,152,0.1)] border border-[#2CADE4]">
             <h2 className="text-3xl font-bold mb-4">Premium</h2>
             <p className="text-xl  mb-2">
               Full credit monitoring with <br /> expert insights.
