@@ -5,7 +5,7 @@ const Newsletter = () => {
     <section>
       <div className="max-w-7xl mx-auto py-20 px-6 md:px-12 bg-white rounded-2xl  text-center">
         <div>
-          <h2 className="text-3xl md:text-[61px] font-extrabold text-gray-900 mb-4">
+          <h2 className="text-3xl md:text-[61px]   mb-4">
             Check Your Credit Score Instantly
           </h2>
           <p className="text-black text-lg md:text-xl mb-8">

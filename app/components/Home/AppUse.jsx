@@ -5,8 +5,8 @@ export default function AppUse() {
     <section className="w-full bg-[#E7F2F7] py-20">
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row gap-12">
         {/* LEFT TEXT CONTENT */}
-        <div className="md:w-1/2">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-black leading-tight">
+        <div className="md:w-1/2 flex flex-col justify-center">
+          <h2 className="text-4xl md:text-5xl  text-black leading-tight">
             How to use <br /> CHEQUEME App
           </h2>
 

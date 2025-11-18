@@ -1,20 +1,20 @@
 import { SlSocialInstagram } from "react-icons/sl";
 import { CiTwitter } from "react-icons/ci";
 import { SlSocialFacebook } from "react-icons/sl";
-import { FiLinkedin } from "react-icons/fi";
+import { FiLinkedin, FiPhone } from "react-icons/fi";
 import { FaLocationArrow } from "react-icons/fa";
-import { FaPhoneVolume } from "react-icons/fa6";
+import { FiPhoneCall } from "react-icons/fi";
 
 export default function Footer() {
   return (
     <footer className="w-full bg-[#114D6F] text-white py-12">
       {/* TOP CALL SECTION */}
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center border-b border-white/30 pb-6">
-        <h2 className="text-2xl font-bold">Give Us A Call Now!</h2>
+        <h2 className="text-2xl md:text-3xl ">Give Us A Call Now!</h2>
 
-        <div className="flex items-center gap-3 text-xl mt-4 md:mt-0">
+        <div className="flex items-center gap-3 text-2xl mt-4 md:mt-0">
           <span>
-            <FaPhoneVolume />
+            <FiPhoneCall className="text-3xl ml-[-16px]" />
           </span>
           <p>+052 (034) 7865</p>
         </div>
@@ -24,7 +24,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col md:flex-row justify-between gap-12 border-b border-white/30 pb-10">
         {/* DISCLAIMER TEXT */}
         <div className="flex-1">
-          <h3 className="text-2xl font-bold underline pb-2 mb-4">Disclaimer</h3>
+          <h3 className="text-2xl  underline pb-2 mb-4">Disclaimer</h3>
 
           <p className="text-sm leading-relaxed mb-4">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas
@@ -39,7 +39,7 @@ export default function Footer() {
 
         {/* SUBSCRIBE SECTION */}
         <div className="w-full md:w-1/3">
-          <h3 className="text-2xl font-bold underline mb-4">Subscribe</h3>
+          <h3 className="text-2xl  underline mb-4">Subscribe</h3>
 
           {/* Input & Button */}
           <div className="flex items-center bg-white rounded-full overflow-hidden w-full">

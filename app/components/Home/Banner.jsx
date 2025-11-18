@@ -2,14 +2,14 @@ import Image from "next/image";
 
 export default function Banner() {
   return (
-    <section className="bg-[#2CADE412] py-20 h-[90vh]">
+    <section className="bg-[#EAF6FF] py-20 h-[90vh]">
       <div className="max-w-7xl mx-auto  flex flex-col md:flex-row items-center justify-between px-6 md:px-12">
         {/* Left Content */}
         <div className="md:w-1/2 text-center md:text-left">
-          <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+          <h1 className="text-4xl md:text-6xl  leading-tight mb-4 font-[var(--font-cobe-heavy)]">
             Check Your Credit <br /> Score Instantly
           </h1>
-          <p className="text-gray-600 text-lg mb-8">
+          <p className="text-gray-600 text-xl mb-8">
             Enter your CUIT and get detailed insights into your financial
             health.
           </p>

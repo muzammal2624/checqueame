@@ -11,37 +11,37 @@ export default function Contact() {
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row md:gap-10">
         {/* LEFT FORM BOX */}
         <div className="w-[100%] md:w-[70%] bg-[#114D6F] p-12 rounded-xl">
-          <h2 className="text-white text-2xl font-semibold mb-6">
+          <h2 className="text-white text-2xl md:text-3xl  mb-6">
             Send a Message
           </h2>
 
           {/* FORM */}
           <form className="flex flex-col gap-4">
             {/* ROW 1 */}
-            <div className="flex flex-col md:flex-row gap-4">
+            <div className="flex flex-col md:flex-row gap-4 mb-2">
               <input
                 type="text"
                 placeholder="First Name"
-                className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[332px]"
+                className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[332px] h-[57px]"
               />
               <input
                 type="text"
                 placeholder="Last Name"
-                className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[332px]"
+                className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[332px] h-[57px]"
               />
             </div>
 
             {/* ROW 2 */}
-            <div className="flex flex-col md:flex-row gap-4">
+            <div className="flex flex-col md:flex-row gap-4  mb-2">
               <input
                 type="text"
                 placeholder="Phone Number"
-                className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[332px]"
+                className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[332px] h-[57px]"
               />
               <input
                 type="email"
                 placeholder="Email Address"
-                className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[332px]"
+                className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[332px] h-[57px]"
               />
             </div>
 
@@ -49,7 +49,7 @@ export default function Contact() {
             <input
               type="text"
               placeholder="Subject"
-              className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[682px]"
+              className=" p-3 rounded-md outline-none bg-white w-[286] md:w-[682px] h-[57px]  mb-2"
             />
 
             {/* MESSAGE */}
@@ -71,9 +71,7 @@ export default function Contact() {
 
         {/* RIGHT CONTACT BOX */}
         <div className="w-[380px] md:h-[425px] bg-[#38B6E8] p-10 rounded-xl text-white mt-16 md:ml-[-100px] ">
-          <h3 className="text-3xl font-semibold mb-6 text-center">
-            Lets Connect
-          </h3>
+          <h3 className="text-3xl  mb-6 text-center">Lets Connect</h3>
 
           <div>
             <ul className="flex flex-col gap-6 justify-center mb-8">
